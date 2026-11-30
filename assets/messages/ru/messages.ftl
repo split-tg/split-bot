@@ -83,9 +83,3 @@ buttons-cancel = 🚫 Отмена
 buttons-ton_connect_url = 📱 Перейти к приложению
 buttons-confirm = ✅ Всё верно
 buttons-create = 🚀 Создать
-
-messages-admin-deposit-usage = ✏️ Использование: <code>/deposit 100</code> — количество звёзд для пополнения баланса бота
-messages-admin-deposit-title = Пополнение баланса бота
-messages-admin-deposit-description = Пополнение баланса бота на { $count } ⭐️
-messages-admin-deposit-failed = ❌ Не удалось создать счёт: { $error }
-messages-admin-deposit-success = ✅ Баланс бота пополнен на { $count } ⭐️
