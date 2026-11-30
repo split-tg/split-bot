@@ -68,6 +68,12 @@ messages-referral-invite =
 
     🚀 { $link }
 
+messages-admin-deposit-usage = ✏️ Usage: <code>/deposit 100</code> — amount of stars to top up the bot balance
+messages-admin-deposit-title = Bot balance top-up
+messages-admin-deposit-description = Top up the bot balance by { $count } ⭐️
+messages-admin-deposit-failed = ❌ Failed to create an invoice: { $error }
+messages-admin-deposit-success = ✅ Bot balance topped up by { $count } ⭐️
+
 buttons-menu = 📚 Menu
 buttons-premium = 💠 Premium
 buttons-stars = ⭐️ Stars
